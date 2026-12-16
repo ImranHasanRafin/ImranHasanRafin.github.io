@@ -14,7 +14,7 @@
   });
 
   // Mark the section being read in the top bar
-  const links = [...nav.querySelectorAll("a")];
+  const links = [...nav.querySelectorAll("a")].filter(a => a.hash && document.querySelector(a.hash));
   const seen = new IntersectionObserver(entries => {
     for (const entry of entries) {
       const link = links.find(a => a.hash === "#" + entry.target.id);
@@ -112,7 +112,7 @@
 
   // Copy email
   const copy = document.getElementById("copyEmail");
-  copy.addEventListener("click", async () => {
+  if (copy) copy.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText("imranhasanrafin@gmail.com");
       copy.textContent = "Copied";
