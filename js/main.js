@@ -42,22 +42,6 @@
   document.getElementById("viewerClose").addEventListener("click", () => viewer.close());
   viewer.addEventListener("click", e => { if (e.target === viewer) viewer.close(); });
 
-  // Training photo strip buttons
-  const strip = document.getElementById("strip");
-  const back = document.getElementById("stripBack");
-  const next = document.getElementById("stripNext");
-  const calm = matchMedia("(prefers-reduced-motion: reduce)");
-  const move = way => strip.scrollBy({ left: way * strip.clientWidth * 0.7, behavior: calm.matches ? "auto" : "smooth" });
-  const edges = () => {
-    back.disabled = strip.scrollLeft < 4;
-    next.disabled = strip.scrollLeft + strip.clientWidth > strip.scrollWidth - 4;
-  };
-  back.addEventListener("click", () => move(-1));
-  next.addEventListener("click", () => move(1));
-  strip.addEventListener("scroll", edges, { passive: true });
-  new ResizeObserver(edges).observe(strip);
-  edges();
-
   // Copy email
   const copy = document.getElementById("copyEmail");
   copy.addEventListener("click", async () => {
