@@ -6,15 +6,19 @@
 <title>Share image</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Public+Sans:wght@400..700&display=block">
 <style>
-body { margin: 0; width: 1200px; height: 630px; overflow: hidden; position: relative; background: #27704a; color: #fff; font: 25px/1.4 "Public Sans", Arial, sans-serif; }
-img { position: absolute; right: 0; top: 0; width: 560px; height: 630px; object-fit: cover; object-position: 50% 22%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%); }
-div { position: absolute; left: 64px; top: 130px; width: 620px; }
-h1 { font: 500 92px/.94 "Newsreader", Georgia, serif; letter-spacing: -.028em; margin: 0 0 30px; }
+body { margin: 0; width: 1200px; height: 630px; overflow: hidden; position: relative; background: linear-gradient(#174a30, #123c27); color: #fff; font: 25px/1.4 "Public Sans", Arial, sans-serif; }
+.arch { position: absolute; right: 78px; bottom: 0; width: 424px; height: 566px; }
+.arch img { width: 100%; height: 100%; object-fit: cover; clip-path: url("#a"); }
+.arch svg { position: absolute; left: -14px; top: -14px; width: 452px; height: 580px; overflow: visible; }
+.arch path { fill: none; stroke: #e3b54a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.text { position: absolute; left: 64px; top: 150px; width: 600px; }
+h1 { font: 500 88px/.94 "Newsreader", Georgia, serif; letter-spacing: -.028em; margin: 0 0 30px; }
 p { margin: 0; max-width: 480px; }
 </style>
 </head>
 <body>
-<img src="../images/portrait-1500.jpg" alt="">
-<div><h1>Md. Imran Hasan Rafin</h1><p>Development communicator, human rights trainer and journalist</p></div>
+<svg width="0" height="0" style="position:absolute"><clipPath id="a" clipPathUnits="objectBoundingBox"><path d="M0 1V.29C0 .14 .22 .1 .5 0C.78 .1 1 .14 1 .29V1Z"/></clipPath></svg>
+<div class="arch"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100V29C0 14 22 10 50 0C78 10 100 14 100 29V100"/></svg><img src="../images/cover-1500.jpg" alt=""></div>
+<div class="text"><h1>Md. Imran Hasan Rafin</h1><p>Development communicator, human rights trainer and journalist</p></div>
 </body>
 </html>
