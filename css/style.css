@@ -47,7 +47,7 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .line > * { flex: var(--r) 1 0; }
 .line > .photo, .line > article > .photo { aspect-ratio: var(--r); }
 .cap { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; margin-top: 26px; }
-.cap h3, .pair h3 { font-size: clamp(27px, 2.4vw, 34px); line-height: 1.1; }
+.cap h3, .pair h3, .beside h3 { font-size: clamp(27px, 2.4vw, 34px); line-height: 1.1; }
 .cap .when { margin-bottom: 0; }
 
 /* Cover */
@@ -82,6 +82,7 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .go { margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
 /* Milestones */
+.beside { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px clamp(24px, 4vw, 56px); align-items: center; margin-top: clamp(56px, 7vw, 104px); }
 .pair { margin-top: clamp(56px, 7vw, 104px); }
 .pair h3 { margin-top: 26px; }
 
@@ -223,6 +224,7 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
   .line { flex-direction: column; gap: 12px; }
   .line > * { flex: none; }
   .pair { gap: 48px; }
+  .beside { grid-template-columns: 1fr; }
   .cap { grid-template-columns: 1fr; margin-top: 20px; }
   .cover { display: flex; flex-direction: column; min-height: 0; padding: 0; gap: 0; }
   .cover-text { align-self: stretch; padding: 30px var(--gutter) 36px; }
