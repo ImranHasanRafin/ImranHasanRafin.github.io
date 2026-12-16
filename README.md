@@ -7,6 +7,7 @@ A plain HTML and CSS website. It needs no build step and no paid hosting.
 - `js/main.js`: phone menu, photo viewer, copy email button
 - `images/`: web-sized photos
 - `Imran-Hasan-Rafin-CV.pdf`: the public CV. It leaves out the home address and phone number.
+- `links/`: the page the QR code opens, with every contact link, and the contact card (`.vcf`)
 - `source/`: the pages used to make the CV and the link preview image
 
 To change the text, open `index.html` on GitHub, click the pencil, edit, then click "Commit changes". The live site normally updates within a few minutes.

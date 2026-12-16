@@ -159,6 +159,24 @@ blockquote { margin: 0; font: 400 clamp(22px, 2.1vw, 29px)/1.34 var(--serif); te
 .mail button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--champagne); color: #151005; font: 600 15px var(--sans); cursor: pointer; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 32px; list-style: none; padding: 18px 0 0; border-top: 1px solid #ffffff59; margin: 0; }
 .links a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-weight: 600; }
+.qr { display: flex; align-items: center; gap: 20px; width: fit-content; margin-top: 28px; color: #fff; text-decoration: none; }
+.qr img { flex: none; width: 148px; height: 148px; border-radius: 4px; }
+.qr span { max-width: 30ch; font-size: 16px; line-height: 1.5; }
+.qr strong { display: block; font: 500 24px/1.2 var(--serif); margin-bottom: 6px; }
+.qr:hover strong { text-decoration: underline; text-decoration-color: var(--champagne); text-underline-offset: .18em; }
+
+/* Page with all contact links, opened by the QR code */
+html:has(.links-page) { scrollbar-gutter: auto; }
+.links-page { background: var(--bar); }
+.links-page .cover { min-height: 100svh; }
+.links-page h1 { font-size: clamp(44px, 5.6vw, 88px); }
+.links-page .role { margin: 18px 0 0; }
+.links-page .actions { margin-top: 24px; }
+.all-links { list-style: none; margin: 28px 0 0; padding: 0; max-width: 560px; border-top: 1px solid #ffffff40; }
+.all-links a { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 58px; padding: 8px 0; border-bottom: 1px solid #ffffff40; color: #fff; text-decoration: none; }
+.all-links strong { font: 500 22px/1.2 var(--serif); }
+.all-links span { color: #c3cad6; font-size: 15px; text-align: right; overflow-wrap: anywhere; }
+.all-links a:hover strong { text-decoration: underline; text-decoration-color: var(--champagne); text-underline-offset: .18em; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px var(--gutter); background: var(--deep); color: #d5dae5; font-size: 15px; }
 footer p { margin: 0; }
 footer a { color: #fff; }

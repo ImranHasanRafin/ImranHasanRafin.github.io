@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Rafin;Imran Hasan;;Md.;
+FN:Md. Imran Hasan Rafin
+ORG:Genesis Foundation
+TITLE:Director of Management
+EMAIL;TYPE=INTERNET:imranhasanrafin@gmail.com
+ADR;TYPE=WORK:;;;Dhaka;;;Bangladesh
+URL:https://imranhasanrafin.github.io/
+item1.URL:https://www.linkedin.com/in/md-imran-hasan-rafin-a648a2287
+item1.X-ABLabel:LinkedIn
+item2.URL:https://www.facebook.com/mdimranhasan.rafin
+item2.X-ABLabel:Facebook
+item3.URL:https://www.instagram.com/imranhasanrafin
+item3.X-ABLabel:Instagram
+END:VCARD
