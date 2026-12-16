@@ -81,6 +81,8 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .readers li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .go { margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
+.more { display: flex; flex-wrap: wrap; gap: 0 28px; }
+
 /* Milestones */
 #milestones > article + article, .pair { margin-top: clamp(56px, 7vw, 104px); }
 .pair h3 { margin-top: 26px; }
