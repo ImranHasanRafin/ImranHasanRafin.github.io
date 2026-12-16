@@ -96,7 +96,7 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 
 /* Research */
 .thesis { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
-.thesis h3 { font-size: clamp(27px, 2.7vw, 38px); line-height: 1.14; letter-spacing: -.014em; margin-bottom: 20px; text-wrap: pretty; }
+.thesis h3 { font-size: clamp(27px, 2.7vw, 38px); line-height: 1.14; letter-spacing: -.014em; margin-bottom: 20px; text-wrap: balance; }
 .school { display: grid; grid-template-columns: 1.4fr 1fr 1.1fr; gap: 36px clamp(28px, 4vw, 64px); margin-top: clamp(44px, 5vw, 76px); border-top: 2px solid var(--ink); padding-top: 28px; }
 .school p + h3 { margin-top: 26px; }
 table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 14px 0 10px; }
@@ -227,19 +227,34 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
 /* Phones */
 @media (max-width: 700px) {
   body { font-size: 16px; }
-  .line { flex-direction: column; gap: 12px; }
-  .line > * { flex: none; }
+  .band { padding-block: 44px; }
+  .title { margin-bottom: 24px; }
+  #milestones > article + article, .pair, .beside { margin-top: 44px; }
+  .line { gap: 8px; }
+  .pair, .album .line, #projects .line { flex-direction: column; }
+  .pair > *, .album .line > *, #projects .line > * { flex: none; }
   .album .line { gap: 32px; }
+  #training .line { flex-wrap: wrap; }
+  #training .line > :first-child { flex-basis: 100%; }
   .album .line > figure > .photo { aspect-ratio: 4 / 3; }
-  .pair { gap: 48px; }
+  .pair { gap: 44px; }
+  .pair > article > .photo { aspect-ratio: 6 / 5; }
+  .pair > article > .photo img { object-position: 50% 25%; }
+  .pair h3 { margin-top: 20px; }
   .cap { grid-template-columns: 1fr; margin-top: 20px; }
   .cover { display: flex; flex-direction: column; min-height: 0; padding: 0; gap: 0; }
   .cover-text { align-self: stretch; padding: 30px var(--gutter) 36px; }
   .cover h1 { font-size: clamp(46px, 15vw, 72px); }
   .cover-photo { height: auto; min-height: 0; aspect-ratio: 1; object-position: 50% 42%; contain: none; }
   .deck { margin-top: 22px; }
-  .readers, .split, .quotes, .creds, .school, .skills, .side { grid-template-columns: 1fr; }
-  .jobs li { grid-template-columns: 1fr; }
+  .readers, .split, .quotes, .creds, .school { grid-template-columns: 1fr; }
+  .skills { gap: 24px 20px; }
+  .side { grid-template-columns: 1.35fr 1fr; gap: 12px; align-items: start; }
+  .side .photo, .side figure + figure .photo { aspect-ratio: auto; height: 150px; }
+  .readers li { padding-block: 10px; }
+  .creds { gap: 32px; }
+  dl > div { padding-block: 11px; }
+  .jobs li { grid-template-columns: 1fr; gap: 2px; padding-block: 22px; }
   .beside { grid-template-columns: 1fr; }
   .flip > .photo { order: 0; }
   .beyond { gap: 12px; }
