@@ -112,8 +112,8 @@ tbody th { font-weight: 600; }
 .org { font-weight: 600; margin: 4px 0 10px; }
 figure { margin: 0; }
 .jobs-wrap figure { position: sticky; top: 84px; }
-.jobs-wrap .photo { aspect-ratio: 4 / 5; }
-.jobs-wrap .photo img { object-position: 30% 50%; }
+.jobs-wrap .photo { aspect-ratio: 13 / 15; }
+.jobs-wrap .photo img { object-position: 80% 50%; }
 figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .skills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 36px; border-top: 2px solid var(--ink); margin-top: 32px; padding-top: 26px; }
 .skills h3 { font-size: 22px; margin-bottom: 8px; }
@@ -167,8 +167,7 @@ dialog button { display: block; margin: 0 auto; min-height: 44px; padding: 0 22p
   .feature .story { padding: 12px 0 16px; }
   .jobs-wrap { grid-template-columns: 1fr; }
   .jobs-wrap figure { position: static; }
-  .jobs-wrap .photo { aspect-ratio: 3 / 2; }
-  .jobs-wrap .photo img { object-position: 50% 62%; }
+  .jobs-wrap .photo { aspect-ratio: 4 / 3; }
   .skills { grid-template-columns: 1fr 1fr; }
   .creds, .school { grid-template-columns: 1fr 1fr; }
   .creds > :first-child, .school > :first-child { grid-column: 1 / -1; }
