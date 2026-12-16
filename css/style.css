@@ -95,7 +95,7 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .split .title { margin: 0; color: #fff; }
 
 /* Research */
-.thesis { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.thesis { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
 .thesis h3 { font-size: clamp(27px, 2.7vw, 38px); line-height: 1.14; letter-spacing: -.014em; margin-bottom: 20px; text-wrap: balance; }
 .school { display: grid; grid-template-columns: 1.4fr 1fr 1.1fr; gap: 36px clamp(28px, 4vw, 64px); margin-top: clamp(44px, 5vw, 76px); border-top: 2px solid var(--ink); padding-top: 28px; }
 .school p + h3 { margin-top: 26px; }
