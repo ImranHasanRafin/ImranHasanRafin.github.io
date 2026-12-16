@@ -1,0 +1,12 @@
+# Md. Imran Hasan Rafin: portfolio website
+
+A plain HTML and CSS website. It needs no build step and no paid hosting.
+
+- `index.html`: all the text on the page
+- `css/style.css`: colours, type and layout
+- `js/main.js`: phone menu, photo viewer, copy email button
+- `images/`: web-sized photos
+- `Imran-Hasan-Rafin-CV.pdf`: the public CV. It leaves out the home address and phone number.
+- `source/`: the pages used to make the CV and the link preview image
+
+To change the text, open `index.html` on GitHub, click the pencil, edit, then click "Commit changes". The live site normally updates within a few minutes.
