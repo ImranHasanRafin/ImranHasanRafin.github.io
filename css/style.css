@@ -94,6 +94,9 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px clamp(32px, 6vw, 96px); margin-bottom: clamp(32px, 4vw, 56px); align-items: end; }
 .split .title { margin: 0; color: #fff; }
 
+.unis { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 20px; margin-block: clamp(28px, 3vw, 44px) 0; padding: 0; }
+.unis li { padding: 14px 0; border-top: 1px solid #ffffff40; font-weight: 600; line-height: 1.35; }
+
 /* Research */
 .thesis { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: start; }
 .thesis h3 { font-size: clamp(27px, 2.7vw, 38px); line-height: 1.14; letter-spacing: -.014em; margin-bottom: 20px; text-wrap: balance; }
@@ -108,10 +111,16 @@ tbody th { font-weight: 600; }
 /* Experience */
 .jobs-wrap { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
 .jobs { list-style: none; margin: 0; padding: 0; }
-.jobs li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 28px; padding: 30px 0; border-top: 1px solid #c3cad6; }
-.jobs li:first-child { border-top: 2px solid var(--ink); }
+.jobs > li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 28px; padding: 30px 0; border-top: 1px solid #c3cad6; }
+.jobs > li:first-child { border-top: 2px solid var(--ink); }
 .dates { font-size: 15px; color: var(--soft); padding-top: 5px; }
 .org { font-weight: 600; margin: 4px 0 10px; }
+.watch { margin: 16px 0 4px; font-weight: 600; }
+.reports { list-style: none; margin: 0; padding: 0; }
+.reports li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 20px; padding: 0; border: 0; }
+.reports li:first-child { border: 0; }
+.reports a { padding-block: 7px; }
+.reports span { padding-block: 7px; font-size: 15px; color: var(--soft); }
 .mark { display: inline-block; width: auto; height: 24px; margin-right: 9px; vertical-align: -6px; }
 .side { display: grid; gap: 24px; }
 .side .photo { aspect-ratio: 13 / 15; }
@@ -236,6 +245,8 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
   .album .line { gap: 32px; }
   #training .line { flex-wrap: wrap; }
   #training .line > :first-child { flex-basis: 100%; }
+  .unis { grid-template-columns: 1fr 1fr; }
+  .reports span { display: none; }
   .album .line > figure > .photo { aspect-ratio: 4 / 3; }
   .pair { gap: 44px; }
   .pair > article > .photo { aspect-ratio: 6 / 5; }
@@ -254,7 +265,7 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
   .readers li { padding-block: 10px; }
   .creds { gap: 32px; }
   dl > div { padding-block: 11px; }
-  .jobs li { grid-template-columns: 1fr; gap: 2px; padding-block: 22px; }
+  .jobs > li { grid-template-columns: 1fr; gap: 2px; padding-block: 22px; }
   .beside { grid-template-columns: 1fr; }
   .flip > .photo { order: 0; }
   .beyond { gap: 12px; }
