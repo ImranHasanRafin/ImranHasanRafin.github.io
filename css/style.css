@@ -87,7 +87,8 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 
 /* Projects */
 .beside { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px clamp(24px, 4vw, 56px); align-items: center; margin-top: clamp(56px, 7vw, 104px); }
-.story { margin-top: clamp(48px, 6vw, 88px); padding-top: 28px; border-top: 2px solid var(--ink); }
+.flip { grid-template-columns: 1fr 1.5fr; }
+.flip > .photo { order: 1; }
 
 /* Training */
 .split { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px clamp(32px, 6vw, 96px); margin-bottom: clamp(32px, 4vw, 56px); align-items: end; }
@@ -230,7 +231,7 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
   .readers, .split, .quotes, .creds, .school, .skills, .side { grid-template-columns: 1fr; }
   .jobs li { grid-template-columns: 1fr; }
   .beside { grid-template-columns: 1fr; }
-  .story { margin-top: 48px; }
+  .flip > .photo { order: 0; }
   .beyond { gap: 12px; }
   .sky .photo { aspect-ratio: 4 / 5; }
   .contact { padding: 0; }
