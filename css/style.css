@@ -245,6 +245,8 @@ html:has(#viewer[open]) { overflow: hidden; background: var(--deep); }
   .title { margin-bottom: 24px; }
   #milestones > article + article, .pair, .beside { margin-top: 44px; }
   .line { gap: 8px; }
+  .stack { flex-direction: column; }
+  .stack > * { flex: none; }
   .pair, .album .line, #projects .line { flex-direction: column; }
   .pair > *, .album .line > *, #projects .line > * { flex: none; }
   .album .line { gap: 32px; }
