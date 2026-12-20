@@ -46,6 +46,8 @@ figcaption { font-size: 15px; color: var(--soft); margin-top: 12px; }
 .line { display: flex; gap: 20px; }
 .line > * { flex: var(--r) 1 0; }
 .line > .photo, .line > article > .photo, .line > figure > .photo { aspect-ratio: var(--r); }
+/* An article with two photos inside a row: the 20px covers the gap between them, so all heights match */
+@media (min-width: 701px) { .pair > .duo { flex: var(--r) 1 20px; } }
 .cap { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; margin-top: 26px; }
 .cap h3, .pair h3, .beside h3 { font-size: clamp(27px, 2.4vw, 34px); line-height: 1.1; }
 .cap .when { margin-bottom: 0; }
